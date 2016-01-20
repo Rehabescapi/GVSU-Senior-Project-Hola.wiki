@@ -9,4 +9,4 @@ Here we will list the different Journals entries for out members.
 Kevin Tarquinio
 
 
-Nesh Suresh
+[Nesh Suresh](https://github.com/Rehabescapi/GVSU-Senior-Project-Hola/wiki/Nesh-Suresh's-Log)
