@@ -11,9 +11,10 @@ Here we will list the different Journals entries for out members.
 
 [Nesh Suresh](https://github.com/Rehabescapi/GVSU-Senior-Project-Hola/wiki/Nesh-Suresh's-Log)
 
-
+[Project Prospectus](https://docs.google.com/a/mail.gvsu.edu/document/d/1FpK_Pbm5wb7jxQfdk7bq6d9MLw5jUYuBv-euRYui0mc/edit?usp=sharing)
 
 [Assignment 1](http://premium.wpmudev.org/blog/wordpress-development-beginners-php/)
 
 [Basic Reddit](https://www.reddit.com/r/wordpress)
+
 [Leet Subreddit](https://www.reddit.com/r/ProWordPress)
