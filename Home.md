@@ -13,4 +13,7 @@ Here we will list the different Journals entries for out members.
 
 
 
-Assignment 1[Assignment 1](http://premium.wpmudev.org/blog/wordpress-development-beginners-php/)
+[Assignment 1](http://premium.wpmudev.org/blog/wordpress-development-beginners-php/)
+
+[Basic Reddit](https://www.reddit.com/r/wordpress)
+[Leet Subreddit](https://www.reddit.com/r/ProWordPress)
