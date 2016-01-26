@@ -5,6 +5,7 @@
 
 [Simple Press](http://www.elegantthemes.com/demo/?theme=SimplePress)
 
+[Vertex Theme] (http://www.elegantthemes.com/demo/?theme=Vertex)
 
 Client Provided Examples:
 
