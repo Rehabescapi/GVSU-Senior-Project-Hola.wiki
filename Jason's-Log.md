@@ -4,3 +4,19 @@ This will be Jason's Log of journal Entries.
 [Week 1](https://github.com/Rehabescapi/GVSU-Senior-Project-Hola/wiki/Jason-Week-1)
 
 [Week 2](https://github.com/Rehabescapi/GVSU-Senior-Project-Hola/wiki/Jason-Week-2)
+
+Week 3 
+Sunday ~40 mins
+Started googling wordpress tips and tricks. Did a bit of content management of the wiki, sent confirmation emails 
+confirming meeting on Tuesday. Started parsing through the online books on oracle. 
+
+Monday
+Meeting with Englesma 4:00- 5:10
+Etched out and scoped a bit more of what our deadline would be for next week. 
+
+
+
+Tuesday
+Review Englesma Critique of our Prospectus 10 min
+Prepped for 6:00 meeting with client. 40 min
+Set up feature request page on the wiki. 10
