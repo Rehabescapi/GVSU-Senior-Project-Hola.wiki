@@ -1,4 +1,6 @@
-# Kevin Tarquinio's First Journal Entry
+# Kevin Tarquinio's Journal Entries
+
+## Journal Entry 1
 
 Date: 1/19/2016  
 Start time: 5:20 PM  
@@ -7,3 +9,14 @@ Total time spent: 80 minutes
 
 Task Description:   
 Looked over the current website for our client. Met with one of our clients, his partner more knowledge of web design and will be giving us more information in our next meeting. I think we all have a better understanding of the project now and look forward to working on it.
+
+## Journal Entry 2
+
+Date: 1/20/2016  
+Start time: 5:30 PM  
+End time: 7:30 PM  
+Total time spent: 120 minutes  
+
+Task Description:
+Worked on prospectus and reviewed the proposal. The team met up in a conference room to get in a google hangout with both of our clients. We got a better idea of what our clients want and let them know what we needed from them. We need to work with WordPress and familiarize ourselves with this application process.
+
