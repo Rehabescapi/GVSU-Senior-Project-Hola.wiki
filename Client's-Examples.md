@@ -9,6 +9,6 @@
 
 Client Provided Examples:
 
-[One](http://studyabroad.sit.edu/)
+[Study Abroad sit.edu](http://studyabroad.sit.edu/) 
 
-[Two](http://www.ciee.org/study-abroad/)
+[CIEE.org](http://www.ciee.org/study-abroad/)
