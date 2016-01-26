@@ -17,6 +17,12 @@ Etched out and scoped a bit more of what our deadline would be for next week.
 
 
 Tuesday
-Review Englesma Critique of our Prospectus 10 min
-Prepped for 6:00 meeting with client. 40 min
-Set up feature request page on the wiki. 10
+Review Englesma's Critique of our Prospectus 
+
+ 10 min
+Prepped for 6:00 meeting with client.
+
+ 40 min
+Set up feature request page on the wiki. 
+
+10
