@@ -12,17 +12,19 @@ confirming meeting on Tuesday. Started parsing through the online books on oracl
 
 Monday
 Meeting with Englesma 4:00- 5:10
+
+
 Etched out and scoped a bit more of what our deadline would be for next week. 
 
 
 
 Tuesday
-Review Englesma's Critique of our Prospectus 
+Review Englesma's Critique of our Prospectus 10 min
 
- 10 min
+
 Prepped for 6:00 meeting with client.
+40 min
 
- 40 min
+
 Set up feature request page on the wiki. 
-
 10
