@@ -1,7 +1,7 @@
 Welcome to the GVSU-Senior-Project-Hola wiki!
 
 
-Here we will list the different Journals entries for out members.
+Here we will list the different Journals entries for our members.
 
 [Jason Lehmann](https://github.com/Rehabescapi/GVSU-Senior-Project-Hola/wiki/Jason's-Log)
 
