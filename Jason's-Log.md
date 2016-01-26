@@ -7,6 +7,7 @@ This will be Jason's Log of journal Entries.
 
 Week 3 
 Sunday ~40 mins
+
 Started googling wordpress tips and tricks. Did a bit of content management of the wiki, sent confirmation emails 
 confirming meeting on Tuesday. Started parsing through the online books on oracle. 
 
