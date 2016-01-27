@@ -1,3 +1,6 @@
+[Found Trouble shooting checklist](http://zerro-four.com)
+
+
 This will be Jason's Log of journal Entries.
 
 
