@@ -28,4 +28,4 @@ End time: 6:30 PM
 Total time spent: 90 minutes  
 
 Task Description:  
-Our team met and reviewed the graded prospectus. Looked at some WordPress themes that our clients were interested in. Also had a quick video conference with out client to give them an update.
+Our team met and reviewed the graded prospectus. Looked at some WordPress themes that our clients were interested in. Also had a quick video conference with our client to give them an update.
