@@ -34,7 +34,7 @@ Our team met and reviewed the graded prospectus. Looked at some WordPress themes
 ## Journal Entry 4
 Date: 2/2/2016  
 Start time: 5:15 PM  
-End time: 6:30 PM  
+End time:  
 Total time spent:  
   
 Task Description:  
