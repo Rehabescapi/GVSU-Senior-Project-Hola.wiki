@@ -11,6 +11,9 @@ Here we will list the different Journals entries for our members.
 
 [Nesh Suresh](https://github.com/Rehabescapi/GVSU-Senior-Project-Hola/wiki/Nesh-Suresh's-Log)
 
+
+Cloud 9 wordpress development
+
 [Project Prospectus](https://docs.google.com/a/mail.gvsu.edu/document/d/1FpK_Pbm5wb7jxQfdk7bq6d9MLw5jUYuBv-euRYui0mc/edit?usp=sharing)
 
 [Assignment 1](http://premium.wpmudev.org/blog/wordpress-development-beginners-php/)
