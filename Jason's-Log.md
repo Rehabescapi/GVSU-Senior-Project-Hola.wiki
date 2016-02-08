@@ -32,3 +32,17 @@ Prepped for 6:00 meeting with client.
 
 Set up feature request page on the wiki. 
 10
+
+
+Weekend Week 4
+Established new meeting time with Client Thursdays at 6PM
+Spent around 3 Hours over Saturday and Sunday reading Wordpress sites and getting cloud 9 IDE up and running. 
+Looked over the how I spent time on this process and resolved to have a better system in tracking my progress.
+
+Monday 
+4-7pm Working from home, established very rough outline for design document and continued getting the cloud 9 IDE up and running. Did peer reviews 20(min)  Found the browser within the safari browser blocks the virtual wordpress account from working. 
+
+Cataloged possible plugins from the huge saved pages that I looked over. 
+
+
+
