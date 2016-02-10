@@ -12,6 +12,7 @@ Here we will list the different Journals entries for our members.
 [Nesh Suresh](https://github.com/Rehabescapi/GVSU-Senior-Project-Hola/wiki/Nesh-Suresh's-Log)
 
 
+[Design Document] (https://docs.google.com/a/mail.gvsu.edu/document/d/1uVRScKebgD3shDYYsgtmJlBwtfscC8C46T5UxHdYzvA/edit?usp=sharing)
 Cloud 9 wordpress development
 
 [Project Prospectus](https://docs.google.com/a/mail.gvsu.edu/document/d/1FpK_Pbm5wb7jxQfdk7bq6d9MLw5jUYuBv-euRYui0mc/edit?usp=sharing)
