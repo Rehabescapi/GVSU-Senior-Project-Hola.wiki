@@ -65,7 +65,8 @@ Finished the design document, also got our development environment set up. I mad
 ## Journal Entry 7
 Date: 2/10/2016  
 Start time: 4:30 PM  
-End time:  PM  
-Total time spent:  
+End time: 5:30 PM  
+Total time spent: 60 minutes  
   
 Task Description:  
+Met with the team and got our Cloud9 workspace organized. We also talked about the meeting with the client tomorrow and got all of our code into our GitHub repository.
