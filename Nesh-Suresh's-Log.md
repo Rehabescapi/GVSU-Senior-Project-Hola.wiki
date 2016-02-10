@@ -2,6 +2,7 @@
 ___
 ## Current total of minutes spent: 310
 ___ 
+### Entry 1
 **Date:** 1/19/16  
 **Start time:** 5:20 pm  
 **End time:** 6:40 pm  
@@ -11,7 +12,7 @@ ___
  Met at library and reviewed materials before meeting Alejo through google hangouts.   
 
 ___
-
+### Entry 2
 **Date:** 1/20/16    
 **Start time:** 11:10 am  
 **End time:** 11:30 am  
@@ -21,7 +22,7 @@ ___
 Reviewed emails, reserved a room for the meeting later today, created and invited team members to a google doc and started on the team prospectus.  
 
 ___
-
+### Entry 3
 **Date:** 1/20/16    
 **Start time:** 5:00 pm  
 **End time:** 7:00 pm  
@@ -32,7 +33,7 @@ Met with team, and held a video conference with both Tony and Alego discussing m
 
 ___
 
-
+### Entry 4
 **Date:** 1/24/16  
 **Start time:** 1:00 pm  
 **End time:** 2:00 pm    
@@ -43,6 +44,7 @@ Created a blog on WordPress getting familiar with the site and the use of themes
 
 ___
 
+### Entry 5
 **Date:** 1/25/16  
 **Start time:** 11:10 am  
 **End time:** 11:40 am  
@@ -52,5 +54,25 @@ ___
  Responded to emails and reviewed WordPress and took a few notes on the creation of a site to prep for the group meeting later today.   
 
 ___
+___
 
+### Entry 6
+**Date:** 2/3/16  
+**Start time:** 4:00 pm  
+**End time:** 5:15 pm  
+**Total time spent:** 75 min  
+**Task:** Design Critique meeting 
+**Description:**  
+Met with other team members and received input on our current progress as well as provided some feedback on their projects. 
 
+___
+### Entry 7
+**Date:** 2/3/16  
+**Start time:** 9:00 pm  
+**End time:** 10:30 pm  
+**Total time spent:** 90 min  
+**Task:** Design document.
+**Description:**  
+ Worked on the design document through google hangouts.  
+
+___
