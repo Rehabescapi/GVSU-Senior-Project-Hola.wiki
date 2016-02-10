@@ -34,7 +34,7 @@ Our team met and reviewed the graded prospectus. Looked at some WordPress themes
 ## Journal Entry 4
 Date: 2/2/2016  
 Start time: 5:15 PM  
-End time: 7:15 PM 
+End time: 7:15 PM  
 Total time spent: 120 minutes  
   
 Task Description:  
@@ -44,7 +44,7 @@ Worked on some mock-ups of the website's homepage and the application process.
 ## Journal Entry 5
 Date: 2/3/2016  
 Start time: 2:00 PM  
-End time: 5:15 PM 
+End time: 5:15 PM  
 Total time spent: 195 minutes  
   
 Task Description:  
@@ -54,8 +54,16 @@ Prepared the slideshow for our design doc group session. Gave some input to some
 ## Journal Entry 6
 Date: 2/8/2016  
 Start time: 5:00 PM  
-End time: 9:00 PM 
+End time: 9:00 PM  
 Total time spent: 240 minutes  
   
 Task Description:  
 Finished the design document, also got our development environment set up. I made sure I could log on to our Website as an admin. Looked through the code in the on line IDE Cloud9, and then read some documentation about development through Cloud9.
+  
+## Journal Entry 7
+Date: 2/10/2016  
+Start time: 4:30 PM  
+End time:  PM  
+Total time spent:  
+  
+Task Description:  
