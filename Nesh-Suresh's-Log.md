@@ -1,6 +1,6 @@
 # Nesh's journal entries  
 ___
-## Current total of minutes spent: 310
+## Current total of minutes spent: 445
 ___ 
 ### Entry 1
 **Date:** 1/19/16  
