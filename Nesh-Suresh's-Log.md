@@ -52,8 +52,6 @@ ___
 **Task:** Review emails and take notes on WordPress  
 **Description:**  
  Responded to emails and reviewed WordPress and took a few notes on the creation of a site to prep for the group meeting later today.   
-
-___
 ___
 
 ### Entry 6
@@ -61,7 +59,7 @@ ___
 **Start time:** 4:00 pm  
 **End time:** 5:15 pm  
 **Total time spent:** 75 min  
-**Task:** Design Critique meeting 
+**Task:** Design Critique meeting   
 **Description:**  
 Met with other team members and received input on our current progress as well as provided some feedback on their projects. 
 
@@ -71,7 +69,7 @@ ___
 **Start time:** 9:00 pm  
 **End time:** 10:30 pm  
 **Total time spent:** 90 min  
-**Task:** Design document.
+**Task:** Design document.  
 **Description:**  
  Worked on the design document through google hangouts.  
 
