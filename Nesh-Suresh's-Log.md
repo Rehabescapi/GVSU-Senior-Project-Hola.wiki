@@ -1,6 +1,6 @@
 # Nesh's journal entries  
 ___
-## Current total of minutes spent: 535
+## Current total of minutes spent: 645
 ___ 
 ### Entry 1
 **Date:** 1/19/16  
@@ -72,5 +72,15 @@ ___
 **Task:** Design document.  
 **Description:**  
  Worked on the design document through google hangouts, created a cloud9 account, discussed and set new meeting times.  
+___
+
+### Entry 8
+**Date:** 2/10/16  
+**Start time:** 3:30 pm  
+**End time:** 5:20 pm  
+**Total time spent:** 170 min  
+**Task:** Met with group to discuss current standing.  
+**Description:**  
+ Reviewed emails, and then met with group to discuss a new meeting schedule and prepped for meeting with Alejo tomorrow.  
 
 ___
