@@ -1,5 +1,7 @@
 # Kevin Tarquinio's Journal Entries
 
+### Total minutes: 845
+
 ## Journal Entry 1
 
 Date: 1/19/2016  
