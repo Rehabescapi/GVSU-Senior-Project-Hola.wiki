@@ -1,7 +1,7 @@
 Welcome to the GVSU-Senior-Project-Hola wiki!
 
 
-Here we will list the different Journals entries for our members.
+## Journals entries :
 
 [Jason Lehmann](https://github.com/Rehabescapi/GVSU-Senior-Project-Hola/wiki/Jason's-Log)
 
@@ -11,12 +11,17 @@ Here we will list the different Journals entries for our members.
 
 [Nesh Suresh](https://github.com/Rehabescapi/GVSU-Senior-Project-Hola/wiki/Nesh-Suresh's-Log)
 
+___
+
+## Deliverables  
 
 [Design Document] (https://docs.google.com/a/mail.gvsu.edu/document/d/1uVRScKebgD3shDYYsgtmJlBwtfscC8C46T5UxHdYzvA/edit?usp=sharing)
 Cloud 9 wordpress development
 
 [Project Prospectus](https://docs.google.com/a/mail.gvsu.edu/document/d/1FpK_Pbm5wb7jxQfdk7bq6d9MLw5jUYuBv-euRYui0mc/edit?usp=sharing)
 
+___
+## Group Tasks/Notes  
 [Assignment 1](http://premium.wpmudev.org/blog/wordpress-development-beginners-php/)
 
 [Basic Reddit](https://www.reddit.com/r/wordpress)
