@@ -4,10 +4,11 @@
 This will be Jason's Log of journal Entries.
 
 
-| Command | Description |
-| --- | --- |
-| `git status` | List all *new or modified* files |
-| `git diff` | Show file differences that **haven't been** staged |
+| Day |TimeStart| End |Comment|
+| --- | --- | --- | --- |
+| 2-10 | 4:30 | 5:30 | Team meeting |
+| 2-10 | 11:00pm | 12:00 | Worked on connecting github to Cloud 9 IDE |
+|2-11| 4:45pm || Team Meeting prep for Client|
 
 
 
