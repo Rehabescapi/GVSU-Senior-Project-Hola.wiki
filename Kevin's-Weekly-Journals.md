@@ -70,3 +70,11 @@ Total time spent: 60 minutes
   
 Task Description:  
 Met with the team and got our Cloud9 workspace organized. We also talked about the meeting with the client tomorrow and got all of our code into our GitHub repository.
+  
+## Journal Entry 8
+Date: 2/11/2016  
+Start time: 5:15 PM  
+End time:   
+Total time spent:   
+  
+Task Description:  
