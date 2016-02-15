@@ -81,6 +81,17 @@ ___
 **Total time spent:** 170 min  
 **Task:** Met with group to discuss current standing.  
 **Description:**  
- Reviewed emails, and then met with group to discuss a new meeting schedule and prepped for meeting with Alejo tomorrow.  
+ Reviewed emails, and then met with group to discuss a new meeting schedule and prepped for meeting with Tony tomorrow.  
+
+___
+
+### Entry 9
+**Date:** 2/1/16  
+**Start time:** 5:20 pm  
+**End time:** 6:20 pm  
+**Total time spent:** 60 min  
+**Task:** Met with group to work on stuff and meet with Tony via google hangouts.  
+**Description:**  
+ Met with Tony through google hangouts, discussed purchasing a theme and what the best purchase option was. 
 
 ___
