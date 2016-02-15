@@ -1,5 +1,5 @@
 Welcome to the GVSU-Senior-Project-Hola wiki!
-
+##HELL WEEK NEXT WEEK!!!!
 
 ## Journals entries :
 
