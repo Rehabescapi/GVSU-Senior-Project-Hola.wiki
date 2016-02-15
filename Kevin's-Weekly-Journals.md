@@ -1,6 +1,6 @@
 # Kevin Tarquinio's Journal Entries
 
-### Total minutes: 905
+### Total minutes: 980
 
 ## Journal Entry 1
 
@@ -74,6 +74,15 @@ Met with the team and got our Cloud9 workspace organized. We also talked about t
 ## Journal Entry 8
 Date: 2/11/2016  
 Start time: 5:15 PM  
+End time: 6:30 PM  
+Total time spent: 75 minutes  
+  
+Task Description:  
+The group met to go over new meeting times, we now have set days that we will meet to work on as a group. We also talked with Tony about the WordPress theme that needs to be picked out. Once we have a theme to apply we can start moving over some information from the old website.  
+  
+## Journal Entry 9
+Date: 2/15/2016  
+Start time: 4:00 PM  
 End time:   
 Total time spent:   
   
