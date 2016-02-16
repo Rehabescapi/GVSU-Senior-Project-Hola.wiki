@@ -83,7 +83,8 @@ The group met to go over new meeting times, we now have set days that we will me
 ## Journal Entry 9
 Date: 2/15/2016  
 Start time: 4:00 PM  
-End time:   
-Total time spent:   
+End time: 5:00 PM  
+Total time spent: 60 mins   
   
 Task Description:  
+Drew up a schema for the possible applicant database.
