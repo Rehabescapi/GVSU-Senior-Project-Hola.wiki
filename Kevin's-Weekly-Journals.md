@@ -1,6 +1,6 @@
 # Kevin Tarquinio's Journal Entries
 
-### Total minutes: 980
+### Total minutes: 1040
 
 ## Journal Entry 1
 
