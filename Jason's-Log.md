@@ -4,13 +4,13 @@
 This will be Jason's Log of journal Entries.
 
 
-| Day  |TimeStart| End |Comment|Total Time : 20ish Hours |
-| ---- | --- | --- | --- | --- |
+| Day    |TimeStart| End |Comment|Total Time : 20ish Hours |
+| ------ | --- | --- | --- | --- |
 | 2-10 | 4:30 | 5:30 | Team meeting ||
 | 2-10 | 11:00pm | 12:00 | Worked on connecting github to Cloud 9 IDE ||
-|2-11| 4:30pm |6:30pm| Team Meeting prep for Client||
-|2-15| 4:20pm | 6:26pm| Met with kevin for an hour |Finished Intro to github book|
-
+| 2-11 | 4:30pm |6:30pm| Team Meeting prep for Client||
+| 2-15 | 4:20pm | 6:26pm| Met with kevin for an hour |Finished Intro to github book|
+| week 6 | Emails| 1 hour| various emails dealing with Client on  the purchase of premium theme| about 1 Hour|
 
 |
 
