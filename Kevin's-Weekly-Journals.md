@@ -1,6 +1,6 @@
 # Kevin Tarquinio's Journal Entries
 
-### Total minutes: 1145
+### Total minutes: 1242
 
 ## Journal Entry 1
 
@@ -101,8 +101,8 @@ Thought we had a meeting with our client but did not, instead we planned for nex
 ## Journal Entry 11
 Date: 2/22/2016  
 Start time: 5:00 PM  
-End time:   
-Total time spent:    
+End time: 6:37 PM  
+Total time spent: 97 mins  
   
 Task Description:  
 Set up the new Cloud9 work space and made it the new master branch in GitHub.  
