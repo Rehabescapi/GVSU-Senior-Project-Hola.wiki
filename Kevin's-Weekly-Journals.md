@@ -1,6 +1,6 @@
 # Kevin Tarquinio's Journal Entries
 
-### Total minutes: 1040
+### Total minutes: 1145
 
 ## Journal Entry 1
 
@@ -88,3 +88,21 @@ Total time spent: 60 mins
   
 Task Description:  
 Drew up a schema for the possible applicant database.
+  
+## Journal Entry 10
+Date: 2/18/2016  
+Start time: 5:15 PM  
+End time: 7:00 PM  
+Total time spent: 105 mins   
+  
+Task Description:  
+Thought we had a meeting with our client but did not, instead we planned for next week.  
+  
+## Journal Entry 11
+Date: 2/22/2016  
+Start time: 5:00 PM  
+End time:   
+Total time spent:    
+  
+Task Description:  
+Set up the new Cloud9 work space and made it the new master branch in GitHub.  
