@@ -6,16 +6,16 @@ This will be Jason's Log of journal Entries.
 
 | Day    |TimeStart| End |Comment|Total Time : 20ish Hours |
 | ------ | --- | --- | --- | --- |
-| 2-10 | 4:30 | 5:30 | Team meeting ||
-| 2-10 | 11:00pm | 12:00 | Worked on connecting github to Cloud 9 IDE ||
-| 2-11 | 4:30pm |6:30pm| Team Meeting prep for Client||
-| 2-15 | 4:20pm | 6:26pm| Met with kevin for an hour |Finished Intro to github book|
-| Week 6 | Emails| 1 hour| various emails dealing with Client on  the purchase of premium theme| about 1 Hour|
-|Week 7 | Emails |2 hours| Dealt with issues getting the premium theme and communication when client missed regular meeting|  2 + |
-|2-18 | 5:00 pm | 7:00 pm| meet with Kevin for scheduled meeting Client could not make it| ||
-|2-21 | 4:30 pm | 7:00 pm| Looked over client provided rescources over week. Found premium theme issue. | ||
-|2-23 | 4:00 pm | 6:00 pm| Presentation meeting, meet with Kevin Afterward ||
-|
+| 2-10 | 4:30 | 5:30 | Team meeting |1+|
+| 2-10 | 11:00pm | 12:00 | Worked on connecting github to Cloud 9 IDE |2+|
+| 2-11 | 4:30pm |6:30pm| Team Meeting prep for Client|4+|
+| 2-15 | 4:20pm | 6:26pm| Met with kevin for an hour |6+
+| Week 6 | Emails| 1 hour| various emails dealing with Client on  the purchase of premium theme|7+|
+|Week 7 | Emails |2 hours| Dealt with issues getting the premium theme and communication when client missed regular meeting|  9 + |
+|2-18 | 5:00 pm | 7:00 pm| meet with Kevin for scheduled meeting Client could not make it| |11+|
+|2-21 | 4:30 pm | 7:00 pm| Looked over client provided rescources over week. Found premium theme issue. | |13.5+|
+|2-23 | 4:00 pm | 6:00 pm| Presentation meeting, meet with Kevin Afterward |15+||
+|2-24 | 5:00 pm | .... | Prepped for client meeting , outlined goals for Milestone 1 |||
 
 
 
