@@ -15,7 +15,7 @@ This will be Jason's Log of journal Entries.
 |2-18 | 5:00 pm | 7:00 pm| meet with Kevin for scheduled meeting Client could not make it| |11+|
 |2-21 | 4:30 pm | 7:00 pm| Looked over client provided rescources over week. Found premium theme issue. | |13.5+|
 |2-23 | 4:00 pm | 6:00 pm| Presentation meeting, meet with Kevin Afterward |15+||
-|2-24 | 5:00 pm | 6:50 pm | Prepped for client meeting , outlined goals for Milestone 1 ||17.8+|
+|2-24 | 5:00 pm | 6:50 pm | Prepped for client meeting , outlined goals for Milestone 1 |17.8+|
 
 
 
