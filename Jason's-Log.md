@@ -16,7 +16,7 @@ This will be Jason's Log of journal Entries.
 |2-21 | 4:30 pm | 7:00 pm| Looked over client provided rescources over week. Found premium theme issue. | |13.5+|
 |2-23 | 4:00 pm | 6:00 pm| Presentation meeting, meet with Kevin Afterward |15+||
 |2-24 | 5:00 pm | 6:50 pm | Prepped for client meeting , outlined goals for Milestone 1 |17.8+|
-
+|2-26 | 12:30pm | 1:30 pm | Went over Mayfirst people link that tony sent over to me | 18.8+ |
 
 
 
