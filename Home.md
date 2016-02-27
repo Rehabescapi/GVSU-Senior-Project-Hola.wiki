@@ -27,3 +27,7 @@ ___
 [Basic Reddit](https://www.reddit.com/r/wordpress)
 
 [Leet Subreddit](https://www.reddit.com/r/ProWordPress)
+
+
+
+[Dev to live transfer plugin ] (https://wordpress.org/plugins/wordpress-move/)
