@@ -20,6 +20,10 @@ Cloud 9 wordpress development
 
 [Project Prospectus](https://docs.google.com/a/mail.gvsu.edu/document/d/1FpK_Pbm5wb7jxQfdk7bq6d9MLw5jUYuBv-euRYui0mc/edit?usp=sharing)
 
+[Milestone 1 Document](https://docs.google.com/document/d/1RrSxcIsijbubM9e1bWrL3DxPMXBjQEC1fmZ5H61thbs/edit?usp=sharing)
+
+[Milestone 1 Presentation(https://docs.google.com/presentation/d/1dry5w5jxImuarPQ6uJQg45BPs-kCYZxxuzXBtFlinJc/edit?usp=sharing)
+
 ___
 ## Group Tasks/Notes  
 [Assignment 1](http://premium.wpmudev.org/blog/wordpress-development-beginners-php/)
