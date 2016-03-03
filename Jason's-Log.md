@@ -17,6 +17,17 @@ This will be Jason's Log of journal Entries.
 |2-23 | 4:00 pm | 6:00 pm| Presentation meeting, meet with Kevin Afterward |15+||
 |2-24 | 5:00 pm | 6:50 pm | Prepped for client meeting , outlined goals for Milestone 1 |17.8+|
 |2-26 | 12:30pm | 1:30 pm | Went over Mayfirst people link that tony sent over to me | 18.8+ |
+|2-26 | 1:30 pm | 3:30 pm | Worked on Website on Cloud 9 | 20.8+|
+|2-27 | 1:30 om | 4:00 pm | MileStone Crunch / Sketched APP blueprint | 23.3 +|
+|2-28| 2:00 pm | 5:30 pm | Milestone Presentation prep and Meeting | 26.8 + |
+| 3-3 | 5:30 pm | 
+
+
+
+
+
+week 3 5 hour 50 mins
+
 
 
 
