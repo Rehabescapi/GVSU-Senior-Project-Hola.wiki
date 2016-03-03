@@ -26,9 +26,9 @@ This will be Jason's Log of journal Entries.
 
 
 
-week 3 5 hour 50 mins
+week 3 5 hour 50 mins + week 1-2  9 hours
 
-
+14 .5 Hours
 
 
 
