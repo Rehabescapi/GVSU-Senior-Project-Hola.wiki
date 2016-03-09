@@ -20,8 +20,10 @@ This will be Jason's Log of journal Entries.
 |2-26 | 1:30 pm | 3:30 pm | Worked on Website on Cloud 9 | 20.8+|
 |2-27 | 1:30 om | 4:00 pm | MileStone Crunch / Sketched APP blueprint | 23.3 +|
 |2-28| 2:00 pm | 5:30 pm | Milestone Presentation prep and Meeting | 26.8 + |
-| 3-3 | 5:30 pm | 
-
+| 3-3 | 5:30 pm | 7:00pm | Weekly Meeting with Client | 28.3 + |
+| 3-8 | 6:00 pm | 7:00 pm | Resolved admin authentication issue | 29.3|
+|3-8 | 11:00 pm | 12:00 pm | Research Premium theme website | 30.3 |
+| 3-9 | 5:00 pm | 7:00pm | Prepped for weekly meeting | 32.3|
 
 
 
