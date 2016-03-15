@@ -24,7 +24,7 @@ This will be Jason's Log of journal Entries.
 | 3-8 | 6:00 pm | 7:00 pm | Resolved admin authentication issue | 29.3|
 |3-8 | 11:00 pm | 12:00 pm | Research Premium theme website | 30.3 |
 | 3-9 | 5:00 pm | 7:00pm | Prepped for weekly meeting | 32.3|
-
+|3-14 | 8:00 pm | 10:40pm | Worked on Application Form and Created a new git branch| 35.9 Hours| 
 
 
 
