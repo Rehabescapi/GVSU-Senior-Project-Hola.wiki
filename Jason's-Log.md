@@ -26,13 +26,10 @@ This will be Jason's Log of journal Entries.
 | 3-9 | 5:00 pm | 7:00pm | Prepped for weekly meeting | 32.3|
 |3-14 | 8:00 pm | 10:40pm | Worked on Application Form and Created a new git branch| 35.9 Hours| 
 |3-15 | 8:00 pm | 9:10 pm | Drafted email and worked on future planning while occupied with other things | 36.4 Hours |
+| | |week 3 5 hour 50 mins + week 1-2  | 50.9 Hours |
 
-
-
-week 3 5 hour 50 mins + week 1-2  9 hours
 
 14 .5 Hours
-
 
 
 |
