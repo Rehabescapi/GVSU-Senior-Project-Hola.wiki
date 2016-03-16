@@ -2,6 +2,11 @@
 
 ### Total minutes: 1242
 
+| Day    |TimeStart| End |Comment|Total Time :  |
+| ------ | --- | --- | --- | --- |
+| 2-10 | 4:30 | 5:30 | Team meeting |1+|
+| 2-10 | 11:00pm | 12:00 | Worked on connecting github to Cloud 9 IDE |2+|
+| 2-11 | 4:30pm |6:30pm| Team Meeting prep for Client|4+|
 ## Journal Entry 1
 
 Date: 1/19/2016  
