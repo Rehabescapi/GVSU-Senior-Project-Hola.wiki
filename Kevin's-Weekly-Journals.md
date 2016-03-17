@@ -4,7 +4,8 @@
 
 | Day    |TimeStart| End |Comment|Total Time :  |
 | ------ | --- | --- | --- | --- |
-| 2-10 | 4:30 | 5:30 | Team meeting |1+|
+| 1/19 | 5:20 PM | 6:40 PM | Reviewed the current website | 1.3 hours  |
+| 1/20 | 5:30 PM | 7:30 PM | Prospectus and reviewed the proposal, also client meeting | 2 hours  |
 | 2-10 | 11:00pm | 12:00 | Worked on connecting github to Cloud 9 IDE |2+|
 | 2-11 | 4:30pm |6:30pm| Team Meeting prep for Client|4+|
 ## Journal Entry 1
