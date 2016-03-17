@@ -4,7 +4,7 @@
 This will be Jason's Log of journal Entries.
 
 
-| Day    |TimeStart| End |Comment|Total Time : 50. 9 Hours |
+| Day    |TimeStart| End |Comment|Total Time : 52.4 Hours |
 | ------ | --- | --- | --- | --- |
 | 2-10 | 4:30 | 5:30 | Team meeting |1+|
 | 2-10 | 11:00pm | 12:00 | Worked on connecting github to Cloud 9 IDE |2+|
@@ -27,7 +27,7 @@ This will be Jason's Log of journal Entries.
 |3-14 | 8:00 pm | 10:40pm | Worked on Application Form and Created a new git branch| 35.9 Hours| 
 |3-15 | 8:00 pm | 9:10 pm | Drafted email and worked on future planning while occupied with other things | 36.4 Hours |
 |January | |  |week 1-3 adding into new system  |50.9 Hours |
-
+|3-16 | 4:30pm  | 6:00pm | Weekly meeting and updated the rest of the team on wordpress issues. | 52.4 Hours|
 
 14 .5 Hours
 
