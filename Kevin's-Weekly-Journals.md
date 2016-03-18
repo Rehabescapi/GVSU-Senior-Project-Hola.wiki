@@ -4,13 +4,13 @@
 
 | Day    |TimeStart| End |Comment|Total Time :  |
 | ------ | --- | --- | --- | --- |
-| 1/19 | 5:20 PM | 6:40 PM | Reviewed the current website | 1.3 hours  |
-| 1/20 | 5:30 PM | 7:30 PM | Prospectus and reviewed the proposal, also client meeting | 2 hours  |
-| 1/26 | 5:00 PM | 6:30 PM | Looked at some Wordpress themes, also client meeting | 1.5 hours  |
-| 2/2 | 5:15 PM | 7:15 PM | Mock-ups of home page and application pagee | 2 hours  |
-| 2/3 | 2:00 PM | 5:15 PM | Design doc slideshow and then group session | 3.25 hours  |
+| 1/19 | 5:20 PM | 6:40 PM | Reviewed the current website | 1.3 hours |
+| 1/20 | 5:30 PM | 7:30 PM | Prospectus and reviewed the proposal, also client meeting | 2 hours |
+| 1/26 | 5:00 PM | 6:30 PM | Looked at some Wordpress themes, also client meeting | 1.5 hours |
+| 2/2 | 5:15 PM | 7:15 PM | Mock-ups of home page and application pagee | 2 hours |
+| 2/3 | 2:00 PM | 5:15 PM | Design doc slideshow and then group session | 3.25 hours |
 | 2/8 | 5:00 PM | 9:00 PM | Development environment set up, set up Wordpress Admin, read some documentation | 4 hours |
-| 2/10 | 4:30 PM | 5:30 PM | Group meeting, Cloud9 workspace organized and then pushed to GitHub repo | 1 hour  |
+| 2/10 | 4:30 PM | 5:30 PM | Group meeting, Cloud9 workspace organized and then pushed to GitHub repo | 1 hour |
 
 ## Journal Entry 1
 
