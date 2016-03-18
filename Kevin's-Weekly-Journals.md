@@ -1,8 +1,8 @@
-# Kevin Tarquinio's Journal Entries
+# Kevin Tarquinio's Log1
 
-### Total minutes: 1242
+### Total hours: 20.55
 
-| Day    |TimeStart| End |Comment|Total Time : |
+| Day    |TimeStart| End |Comment|Total Time spent: |
 | ------ | --- | --- | --- | --- |
 | 1/19 | 5:20 PM | 6:40 PM | Reviewed the current website | 1.3 hours |
 | 1/20 | 5:30 PM | 7:30 PM | Prospectus and reviewed the proposal, also client meeting | 2 hours |
@@ -11,6 +11,17 @@
 | 2/3 | 2:00 PM | 5:15 PM | Design doc slideshow and then group session | 3.25 hours |
 | 2/8 | 5:00 PM | 9:00 PM | Development environment set up, set up Wordpress Admin, read some documentation | 4 hours |
 | 2/10 | 4:30 PM | 5:30 PM | Group meeting, Cloud9 workspace organized and then pushed to GitHub repo | 1 hour |
+| 2/11 | 5:15 PM | 6:30 PM | Organized meeting times, asked Tony about what wordpress theme he wants | 1.25 hours |
+| 2/15 | 4:00 PM | 5:00 PM | Drew up schema for dB | 1 hour |
+| 2/18 | 5:15 PM | 7:00 PM | Met with Jason, planned for next week | 1.75 hours |
+| 2/22 | 5:00 PM | 6:30 PM | Set up the new Cloud9 workspace as master branch in GitHub | 1.5 hours |
+| 2/24 | 5:00 PM | 7:00 PM | Outlined goals for Milestone 1 | 2 hours |
+| 2/26 | 12:30 PM | 3:30 PM | Worked on Website with group using Cloud9 | 3 hours |
+| 2/27 | 1:30 PM | 4:00 PM | Worked on Website with group using Cloud9 | 3.5 hours |
+| 2/28 | 2:00 PM | 5:30 PM | Milestone prep and presentation | 3.5 hours |
+| 3/3 | 5:30 PM | 7:00 PM | Weekly meeting with Client | 1.5 hours |
+| 3/16 | 4:00 PM | 6:00 PM | Worked on website, discussed plans for Milestone 2 | 2 hours |
+| 3/17 | 4:30 PM | 6:30 PM | Met with Jason and had a meeting with client, prepared for weekend | 2 hours |
 
 ## Journal Entry 1
 
