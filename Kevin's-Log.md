@@ -1,6 +1,4 @@
-# Kevin Tarquinio's Log
-
-### Total hours: 38.05
+# Total hours: 38.05
 
 | Day    |TimeStart| End |Comment|Total Time spent: |
 | ------ | --- | --- | --- | --- |
