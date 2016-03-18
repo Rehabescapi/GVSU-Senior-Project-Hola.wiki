@@ -2,7 +2,7 @@
 
 ### Total minutes: 1242
 
-| Day    |TimeStart| End |Comment|Total Time :  |
+| Day    |TimeStart| End |Comment|Total Time : |
 | ------ | --- | --- | --- | --- |
 | 1/19 | 5:20 PM | 6:40 PM | Reviewed the current website | 1.3 hours |
 | 1/20 | 5:30 PM | 7:30 PM | Prospectus and reviewed the proposal, also client meeting | 2 hours |
