@@ -6,7 +6,7 @@ Welcome to the GVSU-Senior-Project-Hola wiki!
 [Jason Lehmann](https://github.com/Rehabescapi/GVSU-Senior-Project-Hola/wiki/Jason's-Log)
 
 
-[Kevin Tarquinio](https://github.com/Rehabescapi/GVSU-Senior-Project-Hola/wiki/Kevin's-Weekly-Journals)
+[Kevin Tarquinio](https://github.com/Rehabescapi/GVSU-Senior-Project-Hola/wiki/Kevin's-Log)
 
 
 [Nesh Suresh](https://github.com/Rehabescapi/GVSU-Senior-Project-Hola/wiki/Nesh-Suresh's-Log)
