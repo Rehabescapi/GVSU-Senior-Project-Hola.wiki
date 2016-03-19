@@ -20,3 +20,4 @@
 | 3/3 | 5:30 PM | 7:00 PM | Weekly meeting with Client | 1.5 hours |
 | 3/16 | 4:00 PM | 6:00 PM | Worked on website, discussed plans for Milestone 2 | 2 hours |
 | 3/17 | 4:30 PM | 6:30 PM | Met with Jason and had a meeting with client, prepared for weekend | 2 hours |
+| 3/19 | 1:15 PM |  PM |  |  |
