@@ -1,4 +1,4 @@
-# Total hours: 38.05
+# Total hours: 42.05
 
 | Day    |TimeStart| End |Comment|Total Time spent: |
 | ------ | --- | --- | --- | --- |
@@ -20,4 +20,4 @@
 | 3/3 | 5:30 PM | 7:00 PM | Weekly meeting with Client | 1.5 hours |
 | 3/16 | 4:00 PM | 6:00 PM | Worked on website, discussed plans for Milestone 2 | 2 hours |
 | 3/17 | 4:30 PM | 6:30 PM | Met with Jason and had a meeting with client, prepared for weekend | 2 hours |
-| 3/19 | 1:15 PM |  PM |  |  |
+| 3/19 | 1:15 PM |  5:15 PM | Applied new theme to my branch, read through some documentation and created a new homepage | 4 hours |
