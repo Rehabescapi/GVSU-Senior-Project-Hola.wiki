@@ -28,7 +28,8 @@ This will be Jason's Log of journal Entries.
 |3-15 | 8:00 pm | 9:10 pm | Drafted email and worked on future planning while occupied with other things | 36.4 Hours |
 |January | |  |week 1-3 adding into new system  |50.9 Hours |
 |3-16 | 4:30pm  | 6:00pm | Weekly meeting and updated the rest of the team on wordpress issues. | 52.4 Hours|
-
+|3-19 |1pm |3pm |  ||
+|3-20 |3 pm |5:30pm | |
 14 .5 Hours
 
 
