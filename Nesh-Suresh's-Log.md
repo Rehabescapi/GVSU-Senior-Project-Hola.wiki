@@ -1,6 +1,6 @@
 # Nesh's journal entries  
 ___
-## Current total of minutes: 1665
+## Current total of minutes: 1705
 ___ 
 ### Entry 1
 **Date:** 1/19/16  
@@ -157,3 +157,12 @@ ___
 Met with team via Google hangouts,New Template, Worked on site.
 ___
 
+### Entry 16
+**Date:** 3/16/16  
+**Start time:** 2:10 pm  
+**End time:** 2:50 pm  
+**Total time spent:** 40 min  
+**Task:** Caught up on journal.
+**Description:**  
+updated stale journal.
+___
