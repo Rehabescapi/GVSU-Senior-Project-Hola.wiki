@@ -1,6 +1,6 @@
 # Nesh's journal entries  
 ___
-## Current total of minutes: 705
+## Current total of minutes: 1545
 ___ 
 ### Entry 1
 **Date:** 1/19/16  
@@ -86,7 +86,7 @@ ___
 ___
 
 ### Entry 9
-**Date:** 2/1/16  
+**Date:** 2/11/16  
 **Start time:** 5:20 pm  
 **End time:** 6:20 pm  
 **Total time spent:** 60 min  
@@ -95,3 +95,65 @@ ___
  Met with Tony through google hangouts, discussed purchasing a theme and what the best purchase option was. 
 
 ___
+### Entry 10
+**Date:** 2/24/16  
+**Start time:** 5:00 pm  
+**End time:** 7:00 pm  
+**Total time spent:** 120 min  
+**Task:** Meet with team  
+**Description:**  
+Outlined goals for Milestone 1.
+___
+
+### Entry 11
+**Date:** 2/26/16  
+**Start time:** 12:30 pm  
+**End time:** 3:30 pm  
+**Total time spent:** 180 min  
+**Task:** Met with group to work on site through cloud 9.  
+**Description:**  
+Worked on the site added multiple pages from the old site to create a mock up.
+___
+
+
+### Entry 12
+**Date:** 2/27/16  
+**Start time:** 1:30 pm  
+**End time:** 4:00 pm  
+**Total time spent:** 210 min  
+**Task:** Met with group.  
+**Description:**  
+Worked on the site using Cloud 9.
+___
+
+### Entry 13
+**Date:** 2/28/16  
+**Start time:** 2:00 pm  
+**End time:** 5:30 pm  
+**Total time spent:** 210 min  
+**Task:** Milestone prep and presentation.  
+**Description:**  
+Milestone prep and presentation.
+___
+
+### Entry 14
+**Date:** 3/16/16  
+**Start time:** 4:00 pm  
+**End time:** 6:00 pm  
+**Total time spent:** 120 min  
+**Task:** Milestone prep.  
+**Description:**  
+Worked on website, discussed plans for Milestone 2
+___
+
+
+### Entry 15
+**Date:** 3/16/16  
+**Start time:** 2:50 pm  
+**End time:** 4:50 pm  
+**Total time spent:** 120 min  
+**Task:** Work on website  
+**Description:**  
+Met with team via Google hangouts,New Template, Worked on site.
+___
+
