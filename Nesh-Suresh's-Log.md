@@ -1,6 +1,6 @@
 # Nesh's journal entries  
 ___
-## Current total of minutes: 1705
+## Current total of minutes: 1825
 ___ 
 ### Entry 1
 **Date:** 1/19/16  
@@ -165,4 +165,14 @@ ___
 **Task:** Caught up on journal.
 **Description:**  
 updated stale journal.
+___
+
+### Entry 17
+**Date:** 3/22/16  
+**Start time:** 9:00 pm  
+**End time:** 11:00 pm  
+**Total time spent:** 120 min  
+**Task:** edit site
+**Description:**  
+worked on site through cloud 9.
 ___
