@@ -22,8 +22,9 @@ Cloud 9 wordpress development
 
 [Milestone 1 Document](https://docs.google.com/document/d/1RrSxcIsijbubM9e1bWrL3DxPMXBjQEC1fmZ5H61thbs/edit?usp=sharing)
 
-[Milestone 1 Presentation](https://docs.google.com/presentation/d/1dry5w5jxImuarPQ6uJQg45BPs-kCYZxxuzXBtFlinJc/edit?usp=sharing)
-
+[Milestone 1 Presentation](https://docs.google.com/presentation/d/1dry5w5jxImuarPQ6uJQg45BPs-kCYZxxuzXBtFlinJc/edit?usp=sharing)  
+  
+[Milestone 2 Document](https://docs.google.com/document/d/1QfvLRNUDjHphx6YIiAsVUQGV9fqGW08IToFHqoTekrY/edit?usp=sharing)
 ___
 ## Group Tasks/Notes  
 [Assignment 1](http://premium.wpmudev.org/blog/wordpress-development-beginners-php/)
