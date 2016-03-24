@@ -30,6 +30,9 @@ This will be Jason's Log of journal Entries.
 |3-16 | 4:30pm  | 6:00pm | Weekly meeting and updated the rest of the team on wordpress issues. | 52.4 Hours|
 |3-19 |1pm |3pm |  ||
 |3-20 |3 pm |5:30pm | |
+|3-21 |8pm | 9 pm || 
+|3-22 |6-8/ 10-11|
+|3-24| 5:30 | 6:30 |||
 14 .5 Hours
 
 
