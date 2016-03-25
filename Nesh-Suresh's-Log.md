@@ -1,6 +1,6 @@
 # Nesh's journal entries  
 ___
-## Current total of minutes: 2160
+## Current total of minutes: 2230
 ___ 
 ### Entry 1
 **Date:** 1/19/16  
@@ -203,6 +203,16 @@ ___
 **Start time:** 2:00 pm  
 **End time:** 5:15 pm  
 **Total time spent:** 195 min  
+**Task:** Meet with group and report 
+**Description:**  
+Worked on milestone 2 report, and gave presentation.
+___
+
+### Entry 21
+**Date:** 3/24/16  
+**Start time:** 5:20 pm  
+**End time:** 6:30 pm  
+**Total time spent:** 70 min  
 **Task:** Meet with group and report 
 **Description:**  
 Worked on milestone 2 report, and gave presentation.
