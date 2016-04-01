@@ -33,6 +33,8 @@ This will be Jason's Log of journal Entries.
 |3-21 |8pm | 9 pm || 
 |3-22 |6-8/ 10-11|
 |3-24| 5:30 | 6:30 |||
+|3-31 | 5:30 | 7:00|||
+|4-1 | 5:30 | 6:50 | Attempted to Test Email Functions. Started shiftin site from C9 to local Host||
 14 .5 Hours
 
 
