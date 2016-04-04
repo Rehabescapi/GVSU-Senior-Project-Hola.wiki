@@ -36,3 +36,8 @@ ___
 
 
 [Dev to live transfer plugin ] (https://wordpress.org/plugins/wordpress-move/)
+
+## TO DO  
+[] Multipile account types  
+[] Blog for pages  
+[] Donate page  
