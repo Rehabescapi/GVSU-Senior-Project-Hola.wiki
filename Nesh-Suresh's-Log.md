@@ -223,17 +223,17 @@ ___
 **Start time:** 5:20 pm  
 **End time:** 7:30 pm  
 **Total time spent:** 130 min  
-**Task:** Met with Kevin
+**Task:** Met with Kevin  
 **Description:**  
 Worked on Database on myAdmin
 ___
 
-### Entry 22
+### Entry 23
 **Date:** 4/3/16  
 **Start time:** 6:00 pm  
 **End time:** 8:50 pm  
 **Total time spent:** 170 min  
-**Task:** work on site
-**Description:**  
+**Task:** work on site  
+**Description:**   
 Worked on site with team
 ___
