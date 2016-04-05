@@ -1,6 +1,6 @@
 # Nesh's journal entries  
 ___
-## Current total of minutes: 2530
+## Current total of minutes: 2670
 ___ 
 ### Entry 1
 **Date:** 1/19/16  
@@ -236,4 +236,24 @@ ___
 **Task:** work on site  
 **Description:**   
 Worked on site with team
+___
+
+### Entry 24
+**Date:** 4/4/16  
+**Start time:** 8:00 pm  
+**End time:** 10:00 pm  
+**Total time spent:** 120 min  
+**Task:** work on site  
+**Description:**   
+Worked on site with team through google hangouts, noticed footer is broken
+___
+
+### Entry 25
+**Date:** 4/4/16  
+**Start time:** 1:40 pm  
+**End time:** 2:00 pm  
+**Total time spent:** 20 min  
+**Task:** work on fixing footer and talked to Lawrence  
+**Description:**   
+Tried to fix footer and talked to Lawrence about setting up a database for project, sent emails/talked to team.
 ___
