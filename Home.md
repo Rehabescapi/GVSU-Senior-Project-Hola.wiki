@@ -38,6 +38,6 @@ ___
 [Dev to live transfer plugin ] (https://wordpress.org/plugins/wordpress-move/)
 
 ## TO DO  
-[] Multipile account types  
+[] Multiple account types  https://codex.wordpress.org/Roles_and_Capabilities
 [] Blog for pages  
 [] Donate page  
