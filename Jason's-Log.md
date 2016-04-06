@@ -35,7 +35,6 @@ This will be Jason's Log of journal Entries.
 |3-24| 5:30 | 6:30 ||62 Hours|
 |3-31 | 5:30 | 7:00||63.5|
 |4-1 | 5:30 | 6:50 | Attempted to Test Email Functions. Started shiftin site from C9 to local Host|64.5|
-
 |4-2| 6:00| 9:30||67.5 Hours|
 |4-5| 2:00| 2:30| Worked wth Nesh in getting server on Esos | |
 |4-5| 6:00pm |8:25 | Established MEails to work on local Branch || 
