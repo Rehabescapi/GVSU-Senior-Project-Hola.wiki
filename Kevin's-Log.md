@@ -1,4 +1,4 @@
-# Total hours: 51.1 hours
+# Total hours: 55.1 hours
 
 | Day    |TimeStart| End |Comment|Total Time spent: |
 | ------ | --- | --- | --- | --- |
@@ -26,3 +26,5 @@
 | 4/1 | 5:00 PM | 6:00 PM | Worked on database | 1 hour |
 | 4/2 | 7:30 PM | 9:30 PM | Working on foreign keys for database | 2 hours |
 | 4/3 | 5:15 PM | 9:00 PM | Completed database, updated homepage, and added speaking tour page | 3.75 hours |
+| 4/4 | 7:00 PM | 8:00 PM | Created blog entries for speaking tour and looked into blogs for programs | 1 hour |
+| 4/5 | 6:00 PM | 9:00 PM | Created blogs for all programs and organized them, also moved dB tables to C9 | 3 hours |
