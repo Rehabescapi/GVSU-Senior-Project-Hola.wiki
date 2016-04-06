@@ -1,6 +1,6 @@
 # Nesh's journal entries  
 ___
-## Current total of minutes: 2870
+## Current total of minutes: 2930
 ___ 
 ### Entry 1
 **Date:** 1/19/16  
@@ -267,4 +267,15 @@ ___
 **Task:** Meet with team  
 **Description:**   
 Met with team, worked on what to work on during critique, and set up meeting with Lawrence for database.
+___
+
+
+### Entry 26
+**Date:** 4/6/16  
+**Start time:** 2:00 pm  
+**End time:** 3:00 pm  
+**Total time spent:** 60 min  
+**Task:** Meet with Lawrence and Kevin  
+**Description:**   
+Met with Lawrence to figure out database, and then with Kevin to prepare for critique session.
 ___
