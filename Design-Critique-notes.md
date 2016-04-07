@@ -25,3 +25,15 @@
 * Unreadable description in speaking tours header
 * Red background on all parts of the site
 * Some better way to distinguish what is clickable
+
+### Additional Comments
+* Add a link to the nav bar in the drop downs for about the study abroad
+* Trouble finding Facebook, add it to header or a hover icon on the side, also include it under contact us
+* Direct target to the donate page
+* Nav bar size is too big, maybe reduce it while scrolling
+* Add apply to the header
+* Add the about sections to the drop down links
+
+### Tasks that were hard:
+* Finding the Facebook link
+* Donation
