@@ -1,4 +1,4 @@
-Welcome to the GVSU-Senior-Project-Hola wiki!
+#Welcome to the GVSU-Senior-Project-Hola wiki!
 
 ## Journals entries :
 
