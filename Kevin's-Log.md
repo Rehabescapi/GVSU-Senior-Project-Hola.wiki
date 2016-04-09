@@ -1,4 +1,4 @@
-# Total hours: 55.1 hours
+# Total hours: 59.1 hours
 
 | Day    |TimeStart| End |Comment|Total Time spent: |
 | ------ | --- | --- | --- | --- |
@@ -29,3 +29,5 @@
 | 4/4 | 7:00 PM | 8:00 PM | Created blog entries for speaking tour and looked into blogs for programs | 1 hour |
 | 4/5 | 6:00 PM | 9:00 PM | Created blogs for all programs and organized them, also moved dB tables to C9 | 3 hours |
 | 4/6 | 2:00 PM | 5:00 PM | Usability session/design critique | 3 hours |
+| 4/7 | 5:00 PM | 6:00 PM | Went over design notes gathered from usability inspection, went over notes and planned out changes to be implemented over the weekend | 1 hour |
+| 4/9 | 2:00 PM |  |  |  |
