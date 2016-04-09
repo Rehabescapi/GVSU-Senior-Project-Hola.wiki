@@ -28,3 +28,4 @@
 | 4/3 | 5:15 PM | 9:00 PM | Completed database, updated homepage, and added speaking tour page | 3.75 hours |
 | 4/4 | 7:00 PM | 8:00 PM | Created blog entries for speaking tour and looked into blogs for programs | 1 hour |
 | 4/5 | 6:00 PM | 9:00 PM | Created blogs for all programs and organized them, also moved dB tables to C9 | 3 hours |
+| 4/6 | 2:00 PM | 5:00 PM | Usability session/design critique | 3 hours |
