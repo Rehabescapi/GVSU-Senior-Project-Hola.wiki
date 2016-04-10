@@ -1,6 +1,6 @@
 # Nesh's journal entries  
 ___
-## Current total of minutes: 3000
+## Current total of minutes: 3130
 ## Current total of Hours: 50
 ___ 
 ### Entry 1
@@ -290,4 +290,15 @@ ___
 **Task:** Critique session  
 **Description:**   
 Critique session, met with other groups and then had groups preform tasks on site and give feedback on its usability.
+___
+
+
+### Entry 28
+**Date:** 4/9/16  
+**Start time:** 2:15 pm  
+**End time:** 4:25 pm  
+**Total time spent:** 130 min  
+**Task:** Meet with Kevin  
+**Description:**   
+Worked on changes generated through critique
 ___
