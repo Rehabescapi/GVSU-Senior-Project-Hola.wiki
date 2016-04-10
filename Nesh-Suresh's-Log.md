@@ -1,7 +1,7 @@
 # Nesh's journal entries  
 ___
 ## Current total of minutes: 3130
-## Current total of Hours: 50
+## Current total of Hours: 52.2
 ___ 
 ### Entry 1
 **Date:** 1/19/16  
