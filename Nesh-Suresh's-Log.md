@@ -1,7 +1,7 @@
 # Nesh's journal entries  
 ___
-## Current total of minutes: 3130
-## Current total of Hours: 52.2
+## Current total of minutes: 3250
+## Current total of Hours: 54.2
 ___ 
 ### Entry 1
 **Date:** 1/19/16  
@@ -301,4 +301,15 @@ ___
 **Task:** Meet with Kevin  
 **Description:**   
 Worked on changes generated through critique
+___
+
+
+### Entry 28
+**Date:** 4/9/16  
+**Start time:** 6:00 pm  
+**End time:** 8:00 pm  
+**Total time spent:** 120 min  
+**Task:** Meet with Kevin through hangouts  
+**Description:**   
+Worked on changes generated through critique and worked on M3 report.
 ___
