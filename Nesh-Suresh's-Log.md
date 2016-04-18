@@ -1,7 +1,7 @@
 # Nesh's journal entries  
 ___
-## Current total of minutes: 3285
-## Current total of Hours: 54.75
+## Current total of minutes: 3500
+## Current total of Hours: 58.3
 ___ 
 ### Entry 1
 **Date:** 1/19/16  
@@ -322,4 +322,27 @@ End time: 12:35 pm
 Total time spent: 35 min
 Task: Work on site, prep for meeting
 Description:
-Worked on changes generated through critique and worked prepping for meeting before M3 presentaiton.
+Worked on changes generated through critique and worked prepping for meeting before M3 presentation.
+
+___
+
+Entry 31
+
+Date: 4/13/16
+Start time: 3:00 pm
+End time: 5:15 pm
+Total time spent: 135 min
+Task: Meeting with Kevin, M3 presentation and watched other groups
+Description:
+Meeting with Kevin, M3 presentation and watched other groups.
+___
+
+Entry 32
+
+Date: 4/18/16
+Start time: 6:30 pm
+End time: 7:50 pm
+Total time spent: 135 min
+Task: Meeting with Kevin, M3 presentation and watched other groups
+Description:  
+Meeting with Kevin, M3 presentation and watched other groups.
