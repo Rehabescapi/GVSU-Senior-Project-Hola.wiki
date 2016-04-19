@@ -343,6 +343,6 @@ Date: 4/18/16
 Start time: 6:30 pm
 End time: 7:50 pm
 Total time spent: 135 min
-Task: Meeting with Kevin, M3 presentation and watched other groups
+Task: Work on Mexico Testimonial page
 Description:  
-Meeting with Kevin, M3 presentation and watched other groups.
+Create a Mexico testimonial page, added to menu.
