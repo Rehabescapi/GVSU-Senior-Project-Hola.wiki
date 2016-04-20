@@ -1,7 +1,7 @@
 # Nesh's journal entries  
 ___
-## Current total of minutes: 3500
-## Current total of Hours: 58.3
+## Current total of minutes: 3565
+## Current total of Hours: 59.4
 ___ 
 ### Entry 1
 **Date:** 1/19/16  
@@ -346,3 +346,15 @@ Total time spent: 135 min
 Task: Work on Mexico Testimonial page
 Description:  
 Create a Mexico testimonial page, added to menu.
+
+___
+
+Entry 33
+
+Date: 4/19/16
+Start time: 4:05 pm
+End time: 5:00 pm
+Total time spent: 65 min
+Task: Met with Alejo 
+Description:  
+Showed alejo Site, got output, set up next meeting with Tony to host site.
