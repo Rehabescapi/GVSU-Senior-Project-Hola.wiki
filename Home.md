@@ -3,6 +3,7 @@
 ## Journals entries :
 
 [Jason Lehmann](https://github.com/Rehabescapi/GVSU-Senior-Project-Hola/wiki/Jason's-Log)
+
 [May Initiative] (https://github.com/Rehabescapi/GVSU-Senior-Project-Hola/wiki/May-Initiative)
 
 [Kevin Tarquinio](https://github.com/Rehabescapi/GVSU-Senior-Project-Hola/wiki/Kevin's-Log)
