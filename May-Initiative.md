@@ -2,7 +2,6 @@ This will be the wiki page for Jason's May Timesheet.
 
 | Current Goals    |Comment|State |
 | ------ | --- | --- |
-
 |Fix footer./ Clean up Header Menu ||Check.|
 |Look into maintenance modes.|||
 |Figure out how the db was transferred to AUSM Servers:|||
